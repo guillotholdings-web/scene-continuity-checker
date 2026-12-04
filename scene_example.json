@@ -1,0 +1,54 @@
+{
+  "facts": {
+    "label": {
+      "source": "S02",
+      "at": 2,
+      "known_by": [
+        "Lina"
+      ],
+      "state": "confirmed"
+    },
+    "damage": {
+      "source": "S03",
+      "at": 3,
+      "known_by": [
+        "Omar"
+      ],
+      "state": "suspected"
+    },
+    "latch": {
+      "source": "S04",
+      "at": 4,
+      "known_by": [
+        "*"
+      ],
+      "state": "attempted"
+    }
+  },
+  "lines": [
+    {
+      "id": "S05",
+      "at": 5,
+      "speaker": "Omar",
+      "uses": {
+        "label": "confirmed"
+      }
+    },
+    {
+      "id": "S06",
+      "at": 6,
+      "speaker": "Lina",
+      "uses": {
+        "latch": "confirmed"
+      }
+    },
+    {
+      "id": "S07",
+      "at": 7,
+      "speaker": "Omar",
+      "uses": {
+        "damage": "suspected"
+      }
+    }
+  ]
+}
